@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Villa — Contact</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    :root {
+      --accent: #FF5722;
+      --muted: #8a8a8a;
+      --card-radius: 12px;
+      --bg: #ffffff;
+      --dark: #111111;
+      --container-width: 1200px;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: var(--bg);
+      color: #222
+    }
+
+
+    .topbar {
+      font-size: 0.9rem;
+      background: #fff;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.03)
+    }
+
+    .topbar .small {
+      color: #6c6c6c
+    }
+
+
+    .navbar {
+      padding: 1rem 0
+    }
+
+    .navbar-brand {
+      font-weight: 800;
+      letter-spacing: 1px
+    }
+
+    .nav-link {
+      color: rgba(0, 0, 0, 0.75)
+    }
+
+    .nav-link:hover {
+      color: var(--dark)
+    }
+
+    .btn-schedule {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 30px;
+      padding: 10px 18px
+    }
+
+    .hero {
+      position: relative;
+      padding: 80px 0;
+      background-image: url('/assets/images/banner-02.jpg');
+      background-size: cover;
+      background-position: center
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(rgba(0, 0, 0, 0.52), rgba(0, 0, 0, 0.52));
+      z-index: 0
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 1
+    }
+
+    .breadcrumb-pill {
+      display: inline-block;
+      background: #fff;
+      color: #111;
+      padding: 8px 14px;
+      font-size: 0.85rem;
+      border-radius: 4px;
+    }
+
+    .hero-title {
+      font-weight: 900;
+      font-size: 44px;
+      margin-top: 12px;
+      color: #fff
+    }
+
+    .section {
+      padding: 72px 0
+    }
+
+    .lead-muted {
+      color: var(--muted);
+      line-height: 1.6
+    }
+
+    .info-card {
+      background: #fff;
+      border-radius: var(--card-radius);
+      padding: 18px;
+      box-shadow: 0 12px 30px rgba(15, 15, 15, 0.05);
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      border: 1px solid rgba(0, 0, 0, 0.03)
+    }
+
+    .info-card .icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      color: var(--accent);
+      background: linear-gradient(180deg, rgba(255, 87, 34, 0.06), rgba(255, 87, 34, 0.02));
+    }
+
+    .info-card small {
+      color: var(--muted)
+    }
+
+    .form-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 26px;
+      box-shadow: 0 12px 30px rgba(20, 20, 20, 0.06);
+      border: 1px solid rgba(0, 0, 0, 0.03)
+    }
+
+    .form-control {
+      border-radius: 30px;
+      padding: 12px 18px;
+      border: 1px solid #eee
+    }
+
+    textarea.form-control {
+      min-height: 110px;
+      border-radius: 14px;
+      padding: 14px
+    }
+
+    .btn-send {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 30px;
+      padding: 10px 18px;
+      border: 0
+    }
+
+
+    .map-frame {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+      border: 1px solid rgba(0, 0, 0, 0.03)
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 420px;
+      border: 0;
+      display: block
+    }
+
+    footer {
+      background: var(--dark);
+      color: #cfcfcf;
+      padding: 28px 0;
+      font-size: 0.95rem
+    }
+
+   
+    @media (max-width:991px) {
+      .hero {
+        padding: 48px 0
+      }
+
+      .hero-title {
+        font-size: 32px
+      }
+
+      .map-frame iframe {
+        height: 300px
+      }
+    }
+
+ 
+    .muted-small {
+      color: var(--muted);
+      font-size: 0.9rem
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar bg-white border-bottom py-2">
+    <div class="container d-flex justify-content-between small">
+      <div>
+        <img src="assets/images/email-icon.png" alt="Email" class="icon">
+        <span class="contact-text" style="padding-right: 19px;">info@company.com</span>
+        <i class="bi bi-map " style="color: #FF5722"></i> Sunny Isles Beach, FL 33160
+      </div>
+      <div class="social-icons d-flex align-items-center gap-2">
+        <a href="#" class="icon-circle"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="icon-circle"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="icon-circle"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="icon-circle"><i class="bi bi-instagram"></i></a>
+      </div>
+
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html" style="font-size: 27px;">VILLA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-4 px-4">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="property-detail.html">Property Details</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+        <a class="btn btn-dark rounded-pill d-flex align-items-center  px-20 py-0 " href="#" style="gap:10px;">
+          <span style="
+        background:#FF5722; 
+        padding:9px; 
+        border-radius:50%; 
+        display:flex;
+        align-items:lefft;
+        justify-content:left;
+        margin-left:-15px; ">
+            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="currentColor"
+              class="bi bi-archive-fill" viewBox="0 0 17 17">
+              <path
+                d="M12.643 15C13.979 15 15 13.845 15 12.5V5H1v7.5C1 13.845 2.021 15 3.357 15zM5.5 7h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1 0-1M.8 1a.8.8 0 0 0-.8.8V3a.8.8 0 0 0 .8.8h14.4A.8.8 0 0 0 16 3V1.8a.8.8 0 0 0-.8-.8z" />
+            </svg>
+          </span>
+          Schedule a visit
+        </a>
+      </div>
+    </div>
+  </nav>
+
+
+  <section class="position-relative" style="margin-bottom: 100px; margin-top: 80px;">
+
+    <div class="bg-dark position-absolute top-0 start-0 w-100 h-100"
+      style="background: url('./assets/images/dark-background.jpg') center/cover no-repeat; opacity:0.9;">
+    </div>
+
+
+    <div class="container position-relative text-center py-5" style="z-index: 2;">
+      <div class="d-inline-block bg-white px-4 py-2 rounded mb-3">
+        <span class="text-dark fw-semibold">HOME / CONTACT US</span>
+      </div>
+
+      <h1 class="text-white fw-bold display-4 mt-3">
+        CONTACT US
+      </h1>
+    </div>
+
+    <div style="padding-bottom: 380px;"></div>
+  </section>
+
+
+
+  <main class="section">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+
+
+        <div class="col-lg-6">
+          <div>
+            <div style="color:var(--accent); font-weight:700; letter-spacing:1px; font-size:0.85rem">| CONTACT US</div>
+            <h2 style="font-weight:800; font-size:32px; margin-top:18px">Get In Touch<br>With Our Agents</h2>
+            <p class="lead-muted mt-3">When you really need to download best websites, please remember our website XYZ.
+              Also, tell your friends about our website. Thank you for visiting. There is a variety of Bootstrap HTML
+              CSS templates on our website. If you need more information, please contact us.</p>
+          </div>
+
+          <div class="row mt-4 py-5">
+            <div class="col-md-6">
+              <div class="info-card">
+                <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M22 16.92V21a1 1 0 0 1-1.11 1A19 19 0 0 1 3 5.11 1 1 0 0 1 4 4h4.09a1 1 0 0 1 1 .75c.12.66.33 1.3.63 1.9a1 1 0 0 1-.24 1.09L8.91 9.91a16 16 0 0 0 6.09 6.09l1.17-1.17a1 1 0 0 1 1.09-.24c.6.3 1.24.51 1.9.63a1 1 0 0 1 .75 1V22z"
+                      stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg></div>
+                <div>
+                  <div style="font-weight:700; font-size:1rem">010-020-0340</div>
+                  <small>Phone Number</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="info-card">
+                <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 8.5l9 6 9-6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                    <path d="M21 6H3v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6z" stroke="currentColor" stroke-width="1.4"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg></div>
+                <div>
+                  <div style="font-weight:700; font-size:1rem">info@villa.co</div>
+                  <small>Business Email</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+
+        <div class="col-lg-6">
+          <div class="form-card">
+            <form>
+              <div class="mb-3">
+                <label class="form-label small muted-small">Full Name</label>
+                <input type="text" class="form-control" placeholder="Your Name..." aria-label="Full name">
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label small muted-small">Email Address</label>
+                <input type="email" class="form-control" placeholder="Your E-mail..." aria-label="Email address">
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label small muted-small">Subject</label>
+                <input type="text" class="form-control" placeholder="Subject..." aria-label="Subject">
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label small muted-small">Message</label>
+                <textarea class="form-control" placeholder="Your Message" aria-label="Message"></textarea>
+              </div>
+
+              <div class="text-start">
+                <button type="submit" class="btn btn-send"><i class="fa-solid fa-paper-plane me-2"></i> Send
+                  Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="row mt-5">
+        <div class="col-12">
+          <div class="map-frame">
+
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3587.663746445961!2d-80.12007898497416!3d25.941553983600093!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9a4f10f0e0d59%3A0x7f43a9c386e0b708!2sSunny%20Isles%20Beach%2C%20FL%2C%20USA!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+
+  <footer>
+    <div class="container text-center">
+      <small>Copyright © 2048 Villa Agency Co., Ltd. All rights reserved. Design: XYZ</small>
+    </div>
+  </footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
